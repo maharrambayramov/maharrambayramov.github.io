@@ -330,3 +330,6 @@ strong { color: var(--heading); font-weight: 600; }
 
   .projects-grid { grid-template-columns: 1fr; }
 }
+
+/* Live / Code links on project cards */
+.project-links { display: flex; gap: 1rem; }
