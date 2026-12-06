@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic settings: character set and mobile-friendly scaling -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO: what Google and link previews (LinkedIn, WhatsApp) show -->
+  <title>Maharram Bayramov — Front-End Developer</title>
+  <meta name="description" content="Maharram Bayramov — Computer Engineer and Front-End Developer (React, JavaScript) based in Baku, Azerbaijan.">
+  <meta property="og:title" content="Maharram Bayramov — Front-End Developer">
+  <meta property="og:description" content="React · JavaScript · Power BI · Baku, Azerbaijan">
+  <meta property="og:type" content="website">
+
+  <!-- Tab icon made from an emoji-free SVG letter "M" -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231e3a5f'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>M</text></svg>">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">MB<span>.</span></a>
+
+      <!-- Hamburger button: only visible on phones (see CSS) -->
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact" class="btn btn-small">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ========== HERO (first screen) ========== -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Hi, my name is</p>
+        <h1>Maharram Bayramov.</h1>
+        <h2 class="hero-sub">I build clean, responsive web interfaces.</h2>
+        <p class="hero-text">
+          Computer Engineer and Front-End Developer from Baku, working with
+          <strong>React</strong>, <strong>JavaScript</strong> and <strong>Power BI</strong>.
+          Currently open to Front-End / Junior Developer roles.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">See my projects</a>
+          <a href="https://github.com/maharrambayramov" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section reveal">
+      <div class="container">
+        <h2 class="section-title"><span>01.</span> About me</h2>
+        <div class="about-grid">
+          <div>
+            <p>
+              I graduated in Computer Engineering from <strong>Azerbaijan Technical University</strong>.
+              I started with HTML and CSS, moved to JavaScript, and now build single-page apps in
+              <strong>React</strong>, using libraries such as React Router, Axios, MUI, Ant Design and Chakra UI.
+              I have also built small back ends with Node.js, Express and MongoDB.
+            </p>
+            <p>
+              From 2024 to 2026 I served as a <strong>Platoon Commander</strong>, leading a team of 13.
+              That taught me to plan carefully, communicate clearly and take full responsibility for results.
+              I bring the same discipline to writing code.
+            </p>
+            <p>
+              Right now I'm sharpening my skills with new projects and looking for a team where I can
+              grow fast and contribute from day one.
+            </p>
+          </div>
+          <ul class="facts">
+            <li><span>Location</span>Baku, Azerbaijan</li>
+            <li><span>Degree</span>B.Sc. Computer Engineering</li>
+            <li><span>Languages</span>Azerbaijani · English (B1) · German (A1)</li>
+            <li><span>Looking for</span>Front-End / Junior Developer</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section reveal">
+      <div class="container">
+        <h2 class="section-title"><span>02.</span> Skills</h2>
+        <div class="skills-grid">
+          <div class="card">
+            <h3>Front-End</h3>
+            <ul class="tags">
+              <li>React</li><li>JavaScript (ES6+)</li><li>HTML5</li><li>CSS3</li>
+              <li>SCSS</li><li>React Router</li><li>Axios</li><li>Responsive design</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>UI Libraries</h3>
+            <ul class="tags">
+              <li>MUI</li><li>Ant Design</li><li>Chakra UI</li><li>Bootstrap</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Back-End &amp; Data</h3>
+            <ul class="tags">
+              <li>Node.js</li><li>Express</li><li>MongoDB</li><li>REST APIs</li>
+              <li>Power BI</li><li>Python</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Tools &amp; Other</h3>
+            <ul class="tags">
+              <li>Git &amp; GitHub</li><li>Figma</li><li>Computer networking</li>
+              <li>Leadership</li><li>Teamwork</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects" class="section reveal">
+      <div class="container">
+        <h2 class="section-title"><span>03.</span> Projects</h2>
+        <div class="projects-grid">
+
+          <article class="card project">
+            <div class="project-top">
+              <span class="folder">&lt;/&gt;</span>
+              <a href="https://github.com/maharrambayramov/Final_Exam" target="_blank" rel="noopener" aria-label="Final_Exam on GitHub">GitHub ↗</a>
+            </div>
+            <h3>Full-Stack App</h3>
+            <p>Add, list and detail pages on the front end, talking to my own REST API with form validation and a MongoDB database.</p>
+            <ul class="tech"><li>React</li><li>MUI</li><li>Node.js</li><li>Express</li><li>MongoDB</li></ul>
+          </article>
+
+          <article class="card project">
+            <div class="project-top">
+              <span class="folder">&lt;/&gt;</span>
+              <a href="https://github.com/maharrambayramov/05.18-website" target="_blank" rel="noopener" aria-label="05.18-website on GitHub">GitHub ↗</a>
+            </div>
+            <h3>Shop + Admin Dashboard</h3>
+            <p>A store with a separate admin area: dashboard, product table and an add-product form, with client and admin routes.</p>
+            <ul class="tech"><li>React</li><li>React Router</li><li>Chakra UI</li><li>Axios</li></ul>
+          </article>
+
+          <article class="card project">
+            <div class="project-top">
+              <span class="folder">&lt;/&gt;</span>
+              <a href="https://github.com/maharrambayramov/countryapi" target="_blank" rel="noopener" aria-label="countryapi on GitHub">GitHub ↗</a>
+            </div>
+            <h3>Country Explorer</h3>
+            <p>Lists every country from the REST Countries API, with a detail page for each country.</p>
+            <ul class="tech"><li>React</li><li>Ant Design</li><li>Axios</li><li>REST API</li></ul>
+          </article>
+
+          <article class="card project">
+            <div class="project-top">
+              <span class="folder">&lt;/&gt;</span>
+              <a href="https://github.com/maharrambayramov/website" target="_blank" rel="noopener" aria-label="website on GitHub">GitHub ↗</a>
+            </div>
+            <h3>Product Website</h3>
+            <p>Product site with an image carousel, header and footer components, and a form to post new products.</p>
+            <ul class="tech"><li>React</li><li>Ant Design</li><li>Axios</li></ul>
+          </article>
+
+          <article class="card project">
+            <div class="project-top">
+              <span class="folder">&lt;/&gt;</span>
+              <a href="https://github.com/maharrambayramov/pomofocus-timer" target="_blank" rel="noopener" aria-label="pomofocus-timer on GitHub">GitHub ↗</a>
+            </div>
+            <h3>Pomodoro Timer</h3>
+            <p>Focus timer written in plain JavaScript, styled with SCSS split into variables, mixins and a reset.</p>
+            <ul class="tech"><li>JavaScript</li><li>SCSS</li></ul>
+          </article>
+
+          <article class="card project">
+            <div class="project-top">
+              <span class="folder">&lt;/&gt;</span>
+              <a href="https://github.com/maharrambayramov/maharrambayramov.github.io" target="_blank" rel="noopener" aria-label="This portfolio on GitHub">GitHub ↗</a>
+            </div>
+            <h3>This Portfolio</h3>
+            <p>Responsive single-page site with no frameworks, hosted on GitHub Pages.</p>
+            <ul class="tech"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </article>
+
+        </div>
+        <p class="more"><a href="https://github.com/maharrambayramov?tab=repositories" target="_blank" rel="noopener">More on GitHub →</a></p>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE & EDUCATION (timeline) ========== -->
+    <section id="experience" class="section reveal">
+      <div class="container">
+        <h2 class="section-title"><span>04.</span> Experience</h2>
+        <ol class="timeline">
+          <li>
+            <span class="date">2024 – 2026</span>
+            <h3>Platoon Commander <em>· Azerbaijan Armed Forces</em></h3>
+            <p>Led a platoon of 13: planned daily operations, delegated tasks, and trained and mentored team members under pressure.</p>
+          </li>
+          <li>
+            <span class="date">2023</span>
+            <h3>Front-End Developer <em>· CN Network Communication</em></h3>
+            <p>Built and maintained responsive interfaces with React, HTML, CSS and JavaScript, wrote reusable components, and tested pages across browsers.</p>
+          </li>
+          <li>
+            <span class="date">2022 – 2023</span>
+            <h3>Sales Cashier <em>· Bravo Supermarket</em></h3>
+            <p>Customer service and payments in a busy, fast-paced team.</p>
+          </li>
+          <li>
+            <span class="date">2020 – 2024</span>
+            <h3>B.Sc. Computer Engineering <em>· Azerbaijan Technical University</em></h3>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section contact reveal">
+      <div class="container">
+        <h2 class="section-title center"><span>05.</span> Get in touch</h2>
+        <p>I'm open to Front-End and Junior Developer opportunities. Whether you have a role, a question, or just want to say hi, my inbox is open.</p>
+        <a href="mailto:maharram.bayramov.03@gmail.com" class="btn">Say hello</a>
+        <div class="socials">
+          <a href="https://github.com/maharrambayramov" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/maharram-bayramov" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Designed &amp; built by Maharram Bayramov · <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
